@@ -3,6 +3,12 @@ Welcome to the prenomes wiki!
 ## Lembretes
 Usar SQL
 ```sql
+soma fixa
+  SELECT ($1->>$2)::bigint + ($1->>($2+1))::bigint + ($1->>($2+2))::bigint
+    + ($1->>$2+3)::bigint + ($1->>($2+4))::bigint + ($1->>($2+5))::bigint
+    + ($1->>$2+6)::bigint + ($1->>($2+7))::bigint + ($1->>($2+8))::bigint    
+$f$ LANGUAGE SQL IMMUTABLE;
+
 
 CREATE or replace FUNCTION lib.sum_jarray(
   p_j JSONb, 
